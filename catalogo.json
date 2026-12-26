@@ -5,12 +5,12 @@
       "id": "superlimpio",
       "nombre": "SUPERLIMPIO",
       "descripcion": "Friega un supermercado en primera persona con una fregona. Los regalos de un equipo lo ensucian (cubo, carros, camión) y los del otro lo limpian (robots, fregadora, espuma). Deja el suelo impecable y aguanta la cuenta atrás. Se conecta solo a tu directo desde StreamLevel.",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "contrato": 1,
-      "paquete": "https://github.com/STREAMLEVELAPP/streamlevel-descargas/releases/download/superlimpio-v0.9.0/superlimpio-0.9.0.zip",
-      "huella": "9e0acfe7bb85594f57f321a7a6c87fd05f2777bda51b2503532d2b3dcff9a10e",
-      "tamano": 38251581,
-      "ocupa": 109598335,
+      "paquete": "https://github.com/STREAMLEVELAPP/streamlevel-descargas/releases/download/superlimpio-v0.9.1/superlimpio-0.9.1.zip",
+      "huella": "b9709bff17293647ac93b3192457f550fcf97f91d27ba9f92e5450d5d1b1c71d",
+      "tamano": 38240345,
+      "ocupa": 109586899,
       "sistemas": [
         "windows"
       ],
